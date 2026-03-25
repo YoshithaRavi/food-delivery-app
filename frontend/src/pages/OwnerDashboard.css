@@ -1,0 +1,130 @@
+.dashboard-page {
+  background-color: var(--background-secondary, #f8fafc);
+  min-height: calc(100vh - 70px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-card {
+  background: white;
+  border-radius: var(--radius-lg, 12px);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  color: #64748b;
+}
+
+.stat-icon.warning {
+  background-color: #fffbeb;
+  color: #f59e0b;
+}
+
+.stat-icon.success {
+  background-color: #ecfdf5;
+  color: #10b981;
+}
+
+.stat-icon.primary {
+  background-color: #fff7ed;
+  color: var(--primary-color, #ea580c);
+}
+
+.stat-info h3 {
+  font-size: 0.875rem;
+  color: var(--text-muted, #64748b);
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.stat-info p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-color, #1e293b);
+  margin: 0;
+}
+
+.dashboard-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.dashboard-section {
+  background: white;
+  border-radius: var(--radius-lg, 12px);
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.dashboard-section h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-color, #1e293b);
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  padding-bottom: 0.75rem;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.dashboard-table th {
+  font-weight: 600;
+  color: var(--text-muted, #64748b);
+  background-color: var(--background-secondary, #f8fafc);
+}
+
+.dashboard-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: inline-block;
+  text-transform: capitalize;
+}
+
+.status-badge.preparing {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.status-badge.out-for-delivery {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.status-badge.delivered,
+.status-badge.confirmed {
+  background-color: #d1fae5;
+  color: #059669;
+}

@@ -1,0 +1,79 @@
+.payment-card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.methods-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.radio-label.selected {
+  border-color: var(--primary-color);
+  background-color: rgba(239, 68, 68, 0.05); /* very light primary */
+}
+
+.radio-label input[type="radio"] {
+  accent-color: var(--primary-color);
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.order-summary-mini {
+  background-color: var(--background-secondary);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+}
+
+.order-summary-mini .summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.total-amount {
+  color: var(--primary-color);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.btn-full {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.125rem;
+}
+
+.btn.processing {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

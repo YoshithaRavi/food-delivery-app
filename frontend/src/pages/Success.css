@@ -1,0 +1,121 @@
+.success-page {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.order-tracker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-lg);
+  min-width: 300px;
+}
+
+.tracker-animation {
+  margin-bottom: 1rem;
+  animation: bounce 2s infinite ease-in-out;
+}
+
+.status-icon.preparing {
+  color: #f59e0b; /* amber */
+}
+
+.status-icon.delivering {
+  color: #3b82f6; /* blue */
+}
+
+.status-icon.delivered {
+  color: #10b981; /* emerald */
+  animation: none;
+}
+
+.status-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  transition: color 0.3s;
+}
+
+.state-preparing {
+  color: #f59e0b;
+}
+
+.state-out-for-delivery {
+  color: #3b82f6;
+}
+
+.state-delivered {
+  color: #10b981;
+}
+
+.status-message {
+  max-width: 500px;
+  margin: 0 auto 2rem;
+  font-size: 1.125rem;
+  height: 3rem; /* fix height to prevent layout jump */
+}
+
+/* Timeline */
+.tracking-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  width: 80px;
+  text-align: center;
+  transition: color 0.3s;
+}
+
+.timeline-step.active {
+  color: var(--text-color);
+}
+
+.step-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--border-color);
+  transition: background-color 0.3s;
+}
+
+.timeline-step.active .step-dot {
+  background-color: var(--primary-color);
+}
+
+.timeline-line {
+  flex-grow: 1;
+  height: 4px;
+  background-color: var(--border-color);
+  margin: 0 10px;
+  margin-top: -24px; /* align with dots */
+  transition: background-color 0.3s;
+}
+
+.timeline-line.filled {
+  background-color: var(--primary-color);
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
